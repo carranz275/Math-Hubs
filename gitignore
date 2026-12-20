@@ -1,0 +1,38 @@
+# Keep private files out of this public repository.
+# Only the website files (index.html, LICENSE, CREDITS.md) should be uploaded.
+
+# Computer system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Passwords, keys and settings
+.env
+*.env
+*.pem
+*.key
+secrets*
+
+# Teaching documents, student lists and grades
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.pptx
+*roster*
+*Roster*
+*grade*
+*Grade*
+*student*
+*Student*
+
+# Backups and temporary files
+*.bak
+*.tmp
+*~
+~$*
+
+# Build tools (only needed if you rebuild the page yourself)
+node_modules/
