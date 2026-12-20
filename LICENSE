@@ -21,7 +21,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 -----------------------------------------------------------------------------
-This license covers the original code and teaching content of AP Stats Hub.
-The page also contains third-party parts (React, Tailwind CSS, Lucide icons,
-and the Schibsted Grotesk and STIX Two Text fonts) that keep their own
+This license covers the original code and teaching content of Math Hubs.
+The pages also contain third-party parts (React, Tailwind CSS, Lucide icons,
+htm, and several open-source fonts) that keep their own
 licenses. See CREDITS.md for details and full license texts.
